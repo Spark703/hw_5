@@ -17,4 +17,4 @@ def lookup_club_room(club_id: str) -> str:
     for club in SCHEDULE:
         if club["club_id"] == club_id:
             return club["room"]
-    return "club with id " + str(club_id) + " not found"
+    return "Клуб не найден"
